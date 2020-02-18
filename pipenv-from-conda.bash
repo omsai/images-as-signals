@@ -23,8 +23,6 @@ packages =  [package.split('=')[0]
              if package.split('=')[0] != 'python' and
                 package.find('conda') == -1 and
                 package.find('jupyter_') == -1]
-# Also install seaborn for plotting convenience.
-packages += ['seaborn']
 print('conda packages:\n', pformat(packages_orig),
       '\npip packages:\n', pformat(packages))
 with open('requirements.txt', 'w') as stream:
